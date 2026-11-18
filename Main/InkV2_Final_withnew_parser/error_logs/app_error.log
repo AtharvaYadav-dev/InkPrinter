@@ -1680,3 +1680,234 @@ New Session at 2026-11-03 10:32:43
 New Session at 2026-11-03 12:03:59
 ==================================================
 2026-11-03 14:33:56 - CRITICAL - util.py:207 - Serial communication started
+
+==================================================
+New Session at 2026-11-12 10:20:58
+==================================================
+2026-11-12 10:58:04 - CRITICAL - util.py:207 - Serial communication started
+2026-11-12 10:58:12 - CRITICAL - util.py:207 - Serial communication started
+2026-11-12 11:17:08 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+2026-11-12 11:20:17 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+
+==================================================
+New Session at 2026-11-12 14:18:49
+==================================================
+2026-11-12 15:46:31 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 5.00 → 50.28 (Bed: 0.0 → 50.0)
+Y: 5.00 → 9.67 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-12 15:47:32 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 5.00 → 51.00 (Bed: 0.0 → 50.0)
+Y: 5.00 → 9.74 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-12 15:47:47 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 5.00 → 51.00 (Bed: 0.0 → 50.0)
+Y: 5.00 → 9.74 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-12 15:48:13 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 5.00 → 51.00 (Bed: 0.0 → 50.0)
+Y: 5.00 → 9.74 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+
+==================================================
+New Session at 2026-11-13 10:49:54
+==================================================
+2026-11-13 11:05:04 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+
+==================================================
+New Session at 2026-11-13 12:26:23
+==================================================
+2026-11-13 12:47:54 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+
+==================================================
+New Session at 2026-11-13 14:25:27
+==================================================
+2026-11-13 15:18:35 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+
+==================================================
+New Session at 2026-11-14 10:18:46
+==================================================
+2026-11-14 11:12:20 - CRITICAL - util.py:207 - Serial communication started
+2026-11-14 11:12:28 - CRITICAL - util.py:207 - Serial communication started
+2026-11-14 11:31:42 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+2026-11-14 13:16:45 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+2026-11-14 14:39:52 - CRITICAL - util.py:207 - Serial communication started
+
+==================================================
+New Session at 2026-11-14 14:42:32
+==================================================
+2026-11-14 14:43:30 - CRITICAL - util.py:207 - Serial communication started
+2026-11-14 14:43:38 - CRITICAL - util.py:207 - Serial communication started
+
+==================================================
+New Session at 2026-11-14 14:51:51
+==================================================
+
+==================================================
+New Session at 2026-11-14 15:27:59
+==================================================
+
+==================================================
+New Session at 2026-11-16 10:42:28
+==================================================
+2026-11-16 11:06:06 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+
+==================================================
+New Session at 2026-11-16 12:08:49
+==================================================
+2026-11-16 14:14:15 - CRITICAL - util.py:207 - Serial communication started
+
+==================================================
+New Session at 2026-11-16 14:36:57
+==================================================
+2026-11-16 15:37:16 - CRITICAL - util.py:207 - Serial communication started
+
+==================================================
+New Session at 2026-11-17 11:01:31
+==================================================
+2026-11-17 11:01:54 - CRITICAL - util.py:207 - Serial communication started
+2026-11-17 11:19:30 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 5.00 → 36.60 (Bed: 0.0 → 50.0)
+Y: 5.00 → 54.00 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-17 11:20:06 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 0.0
+2026-11-17 12:26:27 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+
+==================================================
+New Session at 2026-11-17 12:28:58
+==================================================
+2026-11-17 12:32:26 - ERROR - util.py:204 - Blackpill is not connected. Please connect via the Black COM page.
+2026-11-17 12:33:49 - CRITICAL - util.py:207 - Serial communication started
+2026-11-17 12:33:52 - CRITICAL - util.py:207 - Serial communication started
+2026-11-17 12:49:39 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 5.0
+
+==================================================
+New Session at 2026-11-17 14:34:06
+==================================================
+
+==================================================
+New Session at 2026-11-17 14:34:24
+==================================================
+
+==================================================
+New Session at 2026-11-17 14:34:43
+==================================================
+
+==================================================
+New Session at 2026-11-17 14:35:34
+==================================================
+2026-11-17 15:37:02 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 5.00 → 36.60 (Bed: 0.0 → 50.0)
+Y: 5.00 → 54.00 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-17 15:37:14 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 5.0, Yoffset = 0.0
+
+==================================================
+New Session at 2026-11-18 11:18:20
+==================================================
+2026-11-18 11:29:49 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 0.0
+2026-11-18 11:30:03 - CRITICAL - util.py:207 - Serial communication started
+2026-11-18 11:30:11 - CRITICAL - util.py:207 - Serial communication started
+
+==================================================
+New Session at 2026-11-18 11:30:55
+==================================================
+2026-11-18 11:31:31 - CRITICAL - util.py:207 - Serial communication started
+2026-11-18 11:58:54 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 0.0
+2026-11-18 12:04:33 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 40.0
+2026-11-18 12:04:45 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 30.00 → 44.80 (Bed: 0.0 → 50.0)
+Y: 40.00 → 59.74 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-18 12:05:09 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 30.0
+2026-11-18 12:08:36 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 40.0
+2026-11-18 12:08:50 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 0.00 → 14.80 (Bed: 0.0 → 50.0)
+Y: 40.00 → 59.74 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-18 12:08:58 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 30.0
+2026-11-18 12:38:32 - CRITICAL - util.py:207 - Serial communication started
+2026-11-18 13:08:23 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 0.00 → 23.00 (Bed: 0.0 → 50.0)
+Y: 30.00 → 58.12 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+
+==================================================
+New Session at 2026-11-18 13:24:06
+==================================================
+2026-11-18 14:17:50 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 30.0
+2026-11-18 14:18:18 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 30.0
+2026-11-18 14:20:41 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 0.0
+2026-11-18 14:23:09 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 0.0
+2026-11-18 14:30:44 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 30.0
+2026-11-18 14:37:28 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 30.0
+2026-11-18 14:39:57 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 0.0
+
+==================================================
+New Session at 2026-11-18 14:40:44
+==================================================
+
+==================================================
+New Session at 2026-11-18 14:41:44
+==================================================
+
+==================================================
+New Session at 2026-11-18 14:42:17
+==================================================
+2026-11-18 14:49:08 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 0.0
+2026-11-18 15:01:53 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 0.0
+2026-11-18 15:22:12 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 0.0
+
+==================================================
+New Session at 2026-11-18 15:25:54
+==================================================
+2026-11-18 15:26:31 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 30.0
+2026-11-18 15:26:54 - ERROR - util.py:204 - Out of Bed Range: Drawing exceeds bed area!
+
+X: 0.00 → 15.18 (Bed: 0.0 → 50.0)
+Y: 30.00 → 52.80 (Bed: 0.0 → 50.0)
+
+Please re-adjust the offsets.
+2026-11-18 15:27:24 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 27.0
+2026-11-18 15:27:32 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 27.0
+
+==================================================
+New Session at 2026-11-18 15:35:44
+==================================================
+2026-11-18 15:47:17 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 27.0, Yoffset = 27.0
+
+==================================================
+New Session at 2026-11-18 15:55:07
+==================================================
+
+==================================================
+New Session at 2026-11-18 15:58:23
+==================================================
+2026-11-18 15:59:01 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 0.0
+2026-11-18 16:02:26 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 30.0, Yoffset = 0.0
+2026-11-18 16:16:25 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 27.0, Yoffset = 0.0
+2026-11-18 16:26:24 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 0.0
+2026-11-18 16:29:49 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 0.0, Yoffset = 27.0
+
+==================================================
+New Session at 2026-11-18 16:30:41
+==================================================
+2026-11-18 16:34:38 - CRITICAL - util.py:207 - Laser 1 : has offset, Xoffset = 27.0, Yoffset = 27.0

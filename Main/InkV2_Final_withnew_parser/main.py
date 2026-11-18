@@ -1302,7 +1302,7 @@ class MainWindow(QMainWindow):
             return
 
         # --- Extrusion Interception for Blackpill (XY Distance Based) ---
-        if gstr.startswith("G90"):
+        if gstr.startswith("G90"):   
             self.is_relative_xy = False
         elif gstr.startswith("G91"):
             self.is_relative_xy = True
