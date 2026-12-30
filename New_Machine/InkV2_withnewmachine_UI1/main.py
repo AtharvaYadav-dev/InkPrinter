@@ -1932,11 +1932,8 @@ class MainWindow(QMainWindow):
                 else:
                     gcode += " X Y Z"
                     
-            if cmd2:
-
-
-
-                    
+            if cmd2:                                            
+                         
                 if self.util.checkSubString(cmd1, "relative", "absolute"): 
                     glist.append(gcode)
                     
@@ -1999,6 +1996,7 @@ class MainWindow(QMainWindow):
     # -------------------------------
     # 1) File Load (+ optional SVG→G-code)
     # -------------------------------
+    
     def _handle_file_load(self):
         file_path, _ = QFileDialog.getOpenFileName(
             self,
